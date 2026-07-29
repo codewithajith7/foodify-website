@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel ="stylesheet" href="index.css"/>
+</head>
+<body>
+    <div class="logo-container">
+
+    <img src="./logo.png" alt="Foodify Logo" class="logo">
+
+    <div>
+
+        <h1>Foodify</h1>
+
+        <p class="tagline">
+            Discover • Cook • Enjoy
+        </p>
+
+    </div>
+
+</div>
+    <h1>Welcome to the recipe page</h1>
+    <input type="search" id="userValue">
+    <button onclick="searchItem()">Search</button>
+    <button onclick="getAllRecipes()">Get all racipes</button>
+    <select id="userMeal" onchange="filterByMeal()">
+        <option value="">Filter By meal</option>
+        <option value="Breakfast">Breakfast</option>
+        <option value="Lunch">Lunch</option>
+        <option value="Dinner">Dinner</option>
+    </select>
+    
+
+  <select id="userCusine" onchange="filterByCusine()">
+    <option value="">Filter By Cuisine</option>
+    <option value="Italian">Italian</option>
+    <option value="Asian">Asian</option>
+    <option value="American">American</option>
+    <option value="Pakistani">Pakistani</option>
+</select>
+
+
+    <div id="recipeContainer" class="recipeContainer">
+
+    </div>
+    <script src="./index.js"></script>
+</body>
+</html>

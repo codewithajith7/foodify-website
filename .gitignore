@@ -1,0 +1,9 @@
+# Dependency directories
+node_modules/
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+
+# Vercel directory
+.vercel/
