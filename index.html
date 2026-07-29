@@ -23,24 +23,24 @@
 
 </div>
     <h1>Welcome to the recipe page</h1>
-    <input type="search" id="userValue">
-    <button onclick="searchItem()">Search</button>
-    <button onclick="getAllRecipes()">Get all racipes</button>
-    <select id="userMeal" onchange="filterByMeal()">
-        <option value="">Filter By meal</option>
-        <option value="Breakfast">Breakfast</option>
-        <option value="Lunch">Lunch</option>
-        <option value="Dinner">Dinner</option>
-    </select>
-    
-
-  <select id="userCusine" onchange="filterByCusine()">
-    <option value="">Filter By Cuisine</option>
-    <option value="Italian">Italian</option>
-    <option value="Asian">Asian</option>
-    <option value="American">American</option>
-    <option value="Pakistani">Pakistani</option>
-</select>
+    <div class="controls-container">
+        <input type="search" id="userValue" placeholder="Search recipes...">
+        <button onclick="searchItem()">Search</button>
+        <button onclick="getAllRecipes()">Get all recipes</button>
+        <select id="userMeal" onchange="filterByMeal()">
+            <option value="">Filter By meal</option>
+            <option value="Breakfast">Breakfast</option>
+            <option value="Lunch">Lunch</option>
+            <option value="Dinner">Dinner</option>
+        </select>
+        <select id="userCusine" onchange="filterByCusine()">
+            <option value="">Filter By Cuisine</option>
+            <option value="Italian">Italian</option>
+            <option value="Asian">Asian</option>
+            <option value="American">American</option>
+            <option value="Pakistani">Pakistani</option>
+        </select>
+    </div>
 
 
     <div id="recipeContainer" class="recipeContainer">

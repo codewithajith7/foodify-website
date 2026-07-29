@@ -16,6 +16,14 @@ h1{
     color:#333;
 }
 
+.controls-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+
 input,
 select,
 button{
